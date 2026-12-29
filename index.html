@@ -4,21 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bus Jam Parking 3D — Official Site | ArcLoomGames Studio</title>
-  <meta name="description" content="Unblock 3D cars, vans, and city buses, match colorful passengers across 5+ vibrant 3D worlds, and solve endless traffic parking puzzles offline in Bus Jam Parking 3D by ArcLoomGames Studio." />
+  <meta name="description" content="Unblock 3D cars, vans, and city buses, lift jams with the VIP Helicopter, and match colorful passengers across 10 custom 3D worlds offline in Bus Jam Parking 3D by ArcLoomGames Studio." />
   <meta property="og:title" content="Bus Jam Parking 3D — ArcLoomGames Studio" />
-  <meta property="og:description" content="Sort 3D buses & clear traffic jams across 5+ vibrant worlds with endless solvable levels, 7-day daily rewards, boosters, and offline play!" />
+  <meta property="og:description" content="Clear traffic jams across 10 custom 3D worlds with VIP Helicopter rescue, World Tour Roadmap, 7-day daily rewards, and offline play!" />
   <meta property="og:image" content="https://naeemliaqatweb.github.io/bus-jam-parking-3d-website/assets/feature-banner.jpg" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" href="./assets/icon.png" />
   <style>
     :root {
       --bg: #0b1630;
-      --bg-soft: #102044;
       --surface: #152954;
-      --surface-light: #ffffff;
       --ink: #f4f8ff;
       --ink-muted: #b9cceb;
-      --dark-ink: #14223d;
       --gold: #ffd447;
       --orange: #ff8c1a;
       --blue: #2986ff;
@@ -44,7 +41,7 @@
       z-index: 100;
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      background: rgba(11, 22, 48, 0.84);
+      background: rgba(11, 22, 48, 0.86);
       border-bottom: 1px solid var(--border);
     }
     .nav-inner {
@@ -67,9 +64,9 @@
       letter-spacing: -0.01em;
     }
     .brand img {
-      width: 42px;
-      height: 42px;
-      border-radius: 11px;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
     }
     .brand small {
@@ -108,15 +105,12 @@
     .hero {
       position: relative;
       background:
-        radial-gradient(circle at 50% 18%, rgba(44, 198, 255, 0.32), transparent 55%),
+        radial-gradient(circle at 50% 18%, rgba(44, 198, 255, 0.34), transparent 55%),
         linear-gradient(180deg, #1b6ce5 0%, #154cb0 52%, var(--bg) 100%);
       padding: 46px 20px 72px;
       text-align: center;
     }
-    .hero-inner {
-      max-width: 1040px;
-      margin: 0 auto;
-    }
+    .hero-inner { max-width: 1040px; margin: 0 auto; }
     .studio-pill {
       display: inline-flex;
       align-items: center;
@@ -145,7 +139,7 @@
       50% { transform: translateY(-8px); }
     }
     .hero-sub {
-      max-width: 720px;
+      max-width: 740px;
       margin: 0 auto 24px;
       font-size: 1.15rem;
       color: #eaf3ff;
@@ -203,7 +197,7 @@
       margin: 0 auto;
       border-radius: 24px;
       padding: 8px;
-      background: linear-gradient(135deg, rgba(255, 224, 102, 0.85), rgba(48, 198, 255, 0.85));
+      background: linear-gradient(135deg, rgba(255, 224, 102, 0.9), rgba(48, 198, 255, 0.9));
       box-shadow: 0 26px 60px rgba(4, 12, 34, 0.6);
     }
     .feature-banner-frame img {
@@ -221,7 +215,7 @@
     }
     .sec-head {
       text-align: center;
-      max-width: 680px;
+      max-width: 700px;
       margin: 0 auto 42px;
     }
     .sec-tag {
@@ -245,11 +239,11 @@
       font-size: 1.03rem;
     }
 
-    /* 4 Screenshot Banners Gallery */
+    /* 6 Screenshot Banners Gallery (3x2) */
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
     }
     .shot-card {
       background: var(--surface);
@@ -261,7 +255,7 @@
     }
     .shot-card:hover {
       transform: translateY(-6px);
-      border-color: rgba(255, 212, 71, 0.65);
+      border-color: rgba(255, 212, 71, 0.68);
       box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
     }
     .shot-card img {
@@ -274,7 +268,7 @@
       padding: 12px 6px 4px;
       text-align: center;
       font-weight: 700;
-      font-size: 0.92rem;
+      font-size: 0.95rem;
       color: #eaf3ff;
     }
 
@@ -306,33 +300,40 @@
       border: 1px solid rgba(41, 134, 255, 0.45);
       margin-bottom: 16px;
     }
-    .feat-card h3 {
-      margin: 0 0 8px;
-      font-size: 1.16rem;
-      color: #ffffff;
-    }
-    .feat-card p {
-      margin: 0;
-      color: var(--ink-muted);
-      font-size: 0.95rem;
-    }
+    .feat-card h3 { margin: 0 0 8px; font-size: 1.15rem; color: #ffffff; }
+    .feat-card p { margin: 0; color: var(--ink-muted); font-size: 0.95rem; }
 
-    /* 5 Worlds Strip */
+    /* 10 Custom 3D Worlds Grid (5x2) */
     .worlds-wrap {
-      background: linear-gradient(180deg, rgba(21, 41, 84, 0.55), rgba(11, 22, 48, 0.2));
+      background: linear-gradient(180deg, rgba(21, 41, 84, 0.58), rgba(11, 22, 48, 0.2));
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
     }
     .worlds-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
-      gap: 14px;
+      gap: 16px;
     }
     .world-card {
-      background: rgba(16, 32, 68, 0.85);
+      background: rgba(16, 32, 68, 0.92);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 20px 16px;
+      overflow: hidden;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .world-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255, 212, 71, 0.65);
+    }
+    .world-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 480 / 178;
+      object-fit: cover;
+      border-bottom: 2px solid rgba(255, 212, 71, 0.45);
+    }
+    .world-body {
+      padding: 14px 12px 16px;
       text-align: center;
     }
     .world-num {
@@ -340,21 +341,14 @@
       background: rgba(255, 212, 71, 0.16);
       color: var(--gold);
       font-weight: 800;
-      font-size: 0.78rem;
-      padding: 4px 10px;
+      font-size: 0.72rem;
+      padding: 3px 9px;
       border-radius: 999px;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
+      letter-spacing: 0.03em;
     }
-    .world-card h3 {
-      margin: 0 0 6px;
-      font-size: 1.05rem;
-      color: #fff;
-    }
-    .world-card p {
-      margin: 0;
-      font-size: 0.88rem;
-      color: var(--ink-muted);
-    }
+    .world-card h3 { margin: 0 0 4px; font-size: 0.98rem; color: #fff; }
+    .world-card p { margin: 0; font-size: 0.82rem; color: var(--ink-muted); line-height: 1.4; }
 
     /* How to Play Steps */
     .steps-grid {
@@ -367,7 +361,6 @@
       border: 1px solid var(--border);
       border-radius: 18px;
       padding: 24px 20px;
-      position: relative;
     }
     .step-badge {
       width: 38px;
@@ -384,7 +377,7 @@
     .step-card h3 { margin: 0 0 8px; font-size: 1.08rem; }
     .step-card p { margin: 0; font-size: 0.93rem; color: var(--ink-muted); }
 
-    /* Trust & Info Box */
+    /* Trust & Support Box */
     .trust-box {
       background: linear-gradient(135deg, #16326b, #11244d);
       border: 1px solid rgba(255, 255, 255, 0.18);
@@ -454,7 +447,7 @@
       cursor: pointer;
     }
 
-    @media (max-width: 960px) {
+    @media (max-width: 980px) {
       .gallery-grid { grid-template-columns: repeat(2, 1fr); }
       .features-grid { grid-template-columns: repeat(2, 1fr); }
       .worlds-grid { grid-template-columns: repeat(2, 1fr); }
@@ -484,7 +477,7 @@
       <nav>
         <a href="#screenshots">Screenshots</a>
         <a href="#features">Features</a>
-        <a href="#worlds">3D Worlds</a>
+        <a href="#worlds">10 Worlds</a>
         <a href="#how-to-play">How to Play</a>
         <a href="./privacy-policy.html">Privacy Policy</a>
         <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.arcloomgames.busjamparking3d" target="_blank" rel="noopener noreferrer">Google Play</a>
@@ -495,17 +488,17 @@
   <!-- Hero Section -->
   <section class="hero" id="top">
     <div class="hero-inner">
-      <div class="studio-pill">Official Android Puzzle Game • v9.0.0</div>
-      <img class="hero-logo" src="./assets/logo-3d.png" alt="Bus Jam Parking 3D Logo with 3D Jelly Men" />
+      <div class="studio-pill">Official Android Puzzle Game • v10.0.0</div>
+      <img class="hero-logo" src="./assets/logo-3d.png" alt="Bus Jam Parking 3D Logo" />
       <p class="hero-sub">
-        Unblock compact cars, vans, and full-size city buses, match colorful 3D passengers waiting at the station,
-        and clear tight parking jams across 5+ vibrant 3D worlds — anytime, even offline!
+        Unblock compact cars, vans, and open-top city buses, lift stuck jams with the VIP Helicopter,
+        and match colorful 3D passengers across 10 custom 3D worlds — anytime, even offline!
       </p>
 
       <div class="badges-row">
-        <span class="chip">5+ 3D Worlds</span>
+        <span class="chip">10 Custom 3D Worlds</span>
+        <span class="chip">VIP Heli Rescue</span>
         <span class="chip">Endless Solvable Levels</span>
-        <span class="chip">60 FPS Smooth 3D</span>
         <span class="chip">Play Offline</span>
         <span class="chip">Colorblind Mode</span>
       </div>
@@ -520,7 +513,7 @@
       </div>
 
       <div class="feature-banner-frame">
-        <img src="./assets/feature-banner.jpg" alt="Bus Jam Parking 3D Feature Banner" />
+        <img src="./assets/feature-banner.jpg" alt="Bus Jam Parking 3D v10 Feature Banner" />
       </div>
     </div>
   </section>
@@ -529,25 +522,33 @@
   <section class="block" id="screenshots">
     <div class="sec-head">
       <span class="sec-tag">In-Game Previews</span>
-      <h2>See Bus Jam Parking 3D in Action</h2>
-      <p>Real Android gameplay screenshots showcasing open-top 3D buses, lively animated station commuters, world tours, and daily rewards. Tap any image to enlarge.</p>
+      <h2>See Bus Jam Parking 3D v10 in Action</h2>
+      <p>Clean gameplay previews showcasing 10 custom 3D worlds, open-top boarding buses, the World Tour Roadmap, and daily rewards. Tap any preview to enlarge.</p>
     </div>
     <div class="gallery-grid">
       <div class="shot-card" onclick="openLightbox('./assets/banner-1.jpg')">
-        <img src="./assets/banner-1.jpg" alt="Sort Buses and Clear the Jam Gameplay" loading="lazy" />
-        <div class="shot-cap">Sort Buses &amp; Clear the Jam</div>
+        <img src="./assets/banner-1.jpg" alt="Clear the Jam in Ocean Coral" loading="lazy" />
+        <div class="shot-cap">Clear the Jam — Ocean Coral</div>
       </div>
       <div class="shot-card" onclick="openLightbox('./assets/banner-2.jpg')">
-        <img src="./assets/banner-2.jpg" alt="Living 3D Bus Station Home Screen" loading="lazy" />
-        <div class="shot-cap">Living 3D Bus Station</div>
+        <img src="./assets/banner-2.jpg" alt="Safari Zoo 3D World" loading="lazy" />
+        <div class="shot-cap">10 3D Worlds — Safari Zoo</div>
       </div>
       <div class="shot-card" onclick="openLightbox('./assets/banner-3.jpg')">
-        <img src="./assets/banner-3.jpg" alt="Explore 5+ 3D Worlds Tour Map" loading="lazy" />
-        <div class="shot-cap">Explore 5+ 3D Worlds</div>
+        <img src="./assets/banner-3.jpg" alt="Candy Carnival 3D Jam" loading="lazy" />
+        <div class="shot-cap">Candy Carnival 3D</div>
       </div>
       <div class="shot-card" onclick="openLightbox('./assets/banner-4.jpg')">
-        <img src="./assets/banner-4.jpg" alt="7-Day Daily Rewards and Mega Chest" loading="lazy" />
-        <div class="shot-cap">7-Day Rewards &amp; Mega Chest</div>
+        <img src="./assets/banner-4.jpg" alt="Neon Cyber Metro 3D World" loading="lazy" />
+        <div class="shot-cap">Neon Cyber Metro</div>
+      </div>
+      <div class="shot-card" onclick="openLightbox('./assets/banner-5.jpg')">
+        <img src="./assets/banner-5.jpg" alt="Home Hub and World Tour Roadmap" loading="lazy" />
+        <div class="shot-cap">World Tour Roadmap Hub</div>
+      </div>
+      <div class="shot-card" onclick="openLightbox('./assets/banner-6.jpg')">
+        <img src="./assets/banner-6.jpg" alt="Daily Mega Rewards Calendar" loading="lazy" />
+        <div class="shot-cap">7-Day Daily Rewards</div>
       </div>
     </div>
   </section>
@@ -557,75 +558,130 @@
     <div class="sec-head">
       <span class="sec-tag">Why Players Love It</span>
       <h2>Built for Deeply Satisfying Puzzle Flow</h2>
-      <p>Every detail is tuned for snappy one-tap strategy, vibrant 3D clarity, and fair mathematically solvable puzzles.</p>
+      <p>Every detail is crafted for crisp one-tap strategy, vibrant custom 3D worlds, and fair mathematically solvable puzzles.</p>
     </div>
     <div class="features-grid">
       <div class="feat-card">
         <div class="feat-ico">🚌</div>
-        <h3>3D Cars, Vans &amp; City Buses</h3>
-        <p>Drive 4-seat compact cars, 6-seat vans, and 10-seat city buses into pickup bays and watch joyful passengers hop directly into open-top 3D seats.</p>
+        <h3>Open-Top 3D Buses &amp; Walk-In</h3>
+        <p>Watch cheerful jelly passengers walk out of the station, hop into recessed open-top 3D seats, and celebrate every full departure with mini confetti showers.</p>
       </div>
       <div class="feat-card">
-        <div class="feat-ico">♾️</div>
-        <h3>Endless Solvable Levels</h3>
-        <p>Start with 10 handcrafted onboarding levels and continue through endless procedurally generated boards verified to be solvable with zero deadlocks.</p>
+        <div class="feat-ico">🌍</div>
+        <h3>10 Custom 3D Worlds</h3>
+        <p>Unlock a brand-new sculpted 3D world every 10 levels on the World Tour Roadmap, followed by endless shuffled solvable puzzles after Level 100.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-ico">🚁</div>
+        <h3>VIP Helicopter Rescue &amp; Boosters</h3>
+        <p>Call the <strong>VIP Helicopter</strong> to lift any blocked bus straight over traffic into a bay, use <strong>Refresh</strong> to recolor vehicles, or tap <strong>Sort</strong> to align the queue.</p>
       </div>
       <div class="feat-card">
         <div class="feat-ico">❄️</div>
         <h3>Smart Mid-Game Twists</h3>
-        <p>Master Mystery (?) hidden vehicles, 3D Garage Tunnel spawners, Ice-Locked vehicles that shatter as you clear space, and Golden VIP Express passengers.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-ico">⚡</div>
-        <h3>3 Tactical Power Boosters</h3>
-        <p>Use <strong>Refresh</strong> to recolor lot vehicles, <strong>Eliminate</strong> to move any vehicle straight to pickup, or <strong>Sort</strong> to align the front queue colors.</p>
+        <p>Master Mystery (?) hidden vehicles, 3D Garage Tunnel spawners, Ice-Locked vehicles that melt as you clear space, and Golden VIP Express riders.</p>
       </div>
       <div class="feat-card">
         <div class="feat-ico">🎁</div>
-        <h3>7-Day Daily Rewards</h3>
-        <p>Log in daily to claim escalating coin bonuses, free boosters, and the Day 7 Golden Mega Chest packed with coins and all three power-ups.</p>
+        <h3>Daily Rewards &amp; Custom Finishes</h3>
+        <p>Claim escalating coin bonuses, free boosters, the Day 7 Mega Chest, and unlock stylish custom bus finishes and VIP Pass perks in the Shop.</p>
       </div>
       <div class="feat-card">
         <div class="feat-ico">♿</div>
-        <h3>Colorblind Mode &amp; Offline Play</h3>
-        <p>Toggle crisp geometric Colorblind Shape Markers anytime in Settings without reloading your level. Progress saves locally offline with atomic recovery.</p>
+        <h3>Cool, Accessible &amp; Offline</h3>
+        <p>Toggle Colorblind Shape Markers and inline Sound, Music, and Haptics icons anytime. Enjoy rotating music tracks and smooth offline play without Wi-Fi.</p>
       </div>
     </div>
   </section>
 
-  <!-- 5 Playable 3D Worlds -->
+  <!-- 10 Custom 3D Worlds -->
   <div class="worlds-wrap" id="worlds">
     <section class="block">
       <div class="sec-head">
         <span class="sec-tag">World Tour</span>
-        <h2>5 Sculpted 3D Worlds Rotating Endlessly</h2>
-        <p>Every 5 levels transport your bus station to a brand-new sunlit diorama with unique 3D portals, props, and lighting.</p>
+        <h2>10 Custom 3D Worlds &amp; Endless Mode</h2>
+        <p>Every 10 levels unlock a handcrafted 3D diorama with unique station architecture, props, colors, and atmosphere.</p>
       </div>
       <div class="worlds-grid">
         <div class="world-card">
-          <span class="world-num">WORLD 1</span>
-          <h3>Metro Central</h3>
-          <p>Classic city train platform with smooth warmup boards and core sorting mechanics.</p>
+          <img src="./assets/world-0.jpg" alt="World 1 Safari Zoo" loading="lazy" />
+          <div class="world-body">
+            <span class="world-num">WORLD 1 • LV.1–10</span>
+            <h3>Safari Zoo</h3>
+            <p>Warm wooden arch, pandas, deer, and sunny warmup boards.</p>
+          </div>
         </div>
         <div class="world-card">
-          <span class="world-num">WORLD 2</span>
-          <h3>Ocean Boardwalk</h3>
-          <p>Turquoise reef deck, giant seashell tunnel portal, and Mystery (?) hidden vehicles.</p>
+          <img src="./assets/world-1.jpg" alt="World 2 Ocean Coral" loading="lazy" />
+          <div class="world-body">
+            <span class="world-num">WORLD 2 • LV.11–20</span>
+            <h3>Ocean Coral</h3>
+            <p>Turquoise bays, seashells, palm breeze &amp; Mystery (?) cars.</p>
+          </div>
         </div>
         <div class="world-card">
-          <span class="world-num">WORLD 3</span>
-          <h3>Sunny City Park</h3>
-          <p>Crimson garden gazebo, park trees, and multi-bus traffic puzzles.</p>
+          <img src="./assets/world-2.jpg" alt="World 3 Sakura Village" loading="lazy" />
+          <div class="world-body">
+            <span class="world-num">WORLD 3 • LV.21–30</span>
+            <h3>Sakura Village</h3>
+            <p>Blossom petals, lantern roofs &amp; 3D Garage Tunnels.</p>
+          </div>
         </div>
         <div class="world-card">
-          <span class="world-num">WORLD 4</span>
-          <h3>Downtown Plaza</h3>
-          <p>Golden sunset plaza introducing 3D Garage Tunnel vehicle spawners.</p>
+          <img src="./assets/world-3.jpg" alt="World 4 Alpine Snow" loading="lazy" />
+          <div class="world-body">
+            <span class="world-num">WORLD 4 • LV.31–40</span>
+            <h3>Alpine Snow</h3>
+            <p>Frosty lodge station, Ice-Locked vehicles &amp; VIP riders.</p>
+          </div>
         </div>
         <div class="world-card">
-          <span class="world-num">WORLD 5</span>
-          <h3>Alpine Express</h3>
-          <p>Snowy igloo station, Ice-Locked vehicles, Golden VIP riders &amp; Finale Boss levels.</p>
+          <img src="./assets/world-4.jpg" alt="World 5 Santorini" loading="lazy" />
+          <div class="world-body">
+            <span class="world-num">WORLD 5 • LV.41–50</span>
+            <h3>Santorini</h3>
+            <p>Blue-domed coastal village with tight multi-bus jams.</p>
+          </div>
+        </div>
+        <div class="world-card">
+          <img src="./assets/world-5.jpg" alt="World 6 Desert Oasis" loading="lazy" />
+          <div class="world-body">
+            <span class="world-num">WORLD 6 • LV.51–60</span>
+            <h3>Desert Oasis</h3>
+            <p>Golden sandstone dunes, canyon arches &amp; tricky turns.</p>
+          </div>
+        </div>
+        <div class="world-card">
+          <img src="./assets/world-6.jpg" alt="World 7 Lavender Fields" loading="lazy" />
+          <div class="world-body">
+            <span class="world-num">WORLD 7 • LV.61–70</span>
+            <h3>Lavender Fields</h3>
+            <p>Pastel purple countryside with flowing multi-color queues.</p>
+          </div>
+        </div>
+        <div class="world-card">
+          <img src="./assets/world-7.jpg" alt="World 8 Candy Carnival" loading="lazy" />
+          <div class="world-body">
+            <span class="world-num">WORLD 8 • LV.71–80</span>
+            <h3>Candy Carnival</h3>
+            <p>Striped circus tent, lollipop signs &amp; cheerful chaos.</p>
+          </div>
+        </div>
+        <div class="world-card">
+          <img src="./assets/world-8.jpg" alt="World 9 Autumn Maple" loading="lazy" />
+          <div class="world-body">
+            <span class="world-num">WORLD 9 • LV.81–90</span>
+            <h3>Autumn Maple</h3>
+            <p>Amber maple plaza with dense strategic parking lots.</p>
+          </div>
+        </div>
+        <div class="world-card">
+          <img src="./assets/world-9.jpg" alt="World 10 Neon Cyber Metro" loading="lazy" />
+          <div class="world-body">
+            <span class="world-num">WORLD 10 • LV.91–100+</span>
+            <h3>Neon Cyber Metro</h3>
+            <p>Glowing neon skyline &amp; endless shuffled tour finale!</p>
+          </div>
         </div>
       </div>
     </section>
@@ -642,7 +698,7 @@
       <div class="step-card">
         <div class="step-badge">1</div>
         <h3>Check the Queue</h3>
-        <p>Look at the colors of the cheerful passengers lined up at the front of the bus station.</p>
+        <p>Look at the colors of the cheerful jelly passengers lined up at the front of the station.</p>
       </div>
       <div class="step-card">
         <div class="step-badge">2</div>
@@ -652,12 +708,12 @@
       <div class="step-card">
         <div class="step-badge">3</div>
         <h3>Fill Pickup Bays</h3>
-        <p>Matching passengers automatically board the open-top seats. Keep your bays open so traffic never jams!</p>
+        <p>Matching passengers hop into open-top seats and celebrate with mini confetti when full!</p>
       </div>
       <div class="step-card">
         <div class="step-badge">4</div>
         <h3>Win &amp; Unlock</h3>
-        <p>Clear every vehicle to earn coins, 3-star ratings, win streaks, and unlock the next 3D world.</p>
+        <p>Clear every vehicle to earn coins, stars, win streaks, and unlock the next 3D world.</p>
       </div>
     </div>
   </section>
@@ -674,7 +730,7 @@
       </div>
       <div style="display:flex; gap:12px; flex-wrap:wrap;">
         <a class="btn btn-primary" href="./privacy-policy.html" style="box-shadow:none; padding:13px 22px;">Privacy Policy</a>
-        <a class="btn btn-secondary" href="mailto:naeemliaqatweb@gmail.com" style="padding:13px 22px;">Email Support</a>
+        <a class="btn btn-secondary" href="mailto:naeemliaqat.spendsense@gmail.com" style="padding:13px 22px;">Email Support</a>
       </div>
     </div>
   </section>
@@ -685,9 +741,9 @@
       <a href="#top">Top</a>
       <a href="#screenshots">Screenshots</a>
       <a href="#features">Features</a>
-      <a href="#worlds">3D Worlds</a>
+      <a href="#worlds">10 Worlds</a>
       <a href="./privacy-policy.html">Privacy Policy</a>
-      <a href="mailto:naeemliaqatweb@gmail.com">naeemliaqatweb@gmail.com</a>
+      <a href="mailto:naeemliaqat.spendsense@gmail.com">naeemliaqat.spendsense@gmail.com</a>
     </div>
     <div>&copy; 2026 <strong>ArcLoomGames Studio</strong> &nbsp;•&nbsp; Package ID: <code>com.arcloomgames.busjamparking3d</code></div>
   </footer>
